@@ -1,0 +1,19 @@
+# === Core Libraries ===
+streamlit==1.28.2
+openai==1.11.0
+python-dotenv==1.0.1
+
+# === Optional (but recommended) ===
+tqdm==4.66.1       # for progress bars or loading indicators
+requests==2.31.0   # for general API handling if needed
+
+# === Development & Testing ===
+pytest==8.1.1
+unittest2==1.1.0
+
+# === System Compatibility ===
+# Add below only if you're facing encoding or charset issues
+# chardet==5.2.0
+
+# === Note ===
+# If you're using Python < 3.10, adjust versions accordingly.
